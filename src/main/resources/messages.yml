@@ -1,0 +1,54 @@
+#                   +-------------------------------------------+
+#                   |   ____  _____   _    _____ _____  __  __  |
+#                   |  / ___||_   _| / \  |  ___|  ___| \ \/ /  |
+#                   |  \___ \  | |  / _ \ | |_  | |_     \  /   |
+#                   |   ___) | | | / ___ \|  _| |  _|    /  \   |
+#                   |  |____/  |_|/_/   \_\_|   |_|     /_/\_\  |
+#                   +-------------------------------------------+
+#                             Messages.yml config file
+#                                   By JoyaniaMC
+
+
+
+
+prefix: "<gradient:#EE4B2B:#AA4A44><bold>STAFFX</bold> <dark_gray>|"
+reload: "%prefix% <reset><gray>All configuration files have been reloaded!" # %prefix%
+
+feature_disabled: "%prefix% <reset><gray>This command is disabled in the server config.yml! Please enable it to use this feature" # %prefix%
+staff_chat: "<gradient:#EE4B2B:#AA4A44><bold>STAFF</bold><dark_gray> %player<dark_gray>: %msg%" # %player% %msg% %prefix%
+client_join: "%player% has joined using %client%!" # %prefix% %player% %client%
+alt_detected: "%prefix% <reset><gray>%alt% has logged in via the same IP address of %player%!" # %prefix% %alt% %player%
+block_word_detected: "%prefix% <reset><gray>You are NOT allowed to say that here!" # %prefix% %player% %message%
+
+vanish:
+  leave: "%prefix% <reset><gray>You have left vanish!" # %prefix% %player%
+  enter: "%prefix% <reset><gray>You have entered vanish!" # %prefix% %player%
+  joinmsg: "<yellow>%player% joined the game</yellow>" # %prefix% %player%
+  quitmsg: "<yellow>%player% left the game</yellow>" # %prefix% %player%
+heal:
+  heal_notify: "%prefix% <reset><gray>You have been healed by %executor%!" # %player% %prefix% %executor%
+  heal_others: "%prefix% <reset><gray>You have healed %target%!" # %player% %prefix% %target%
+  heal_self: "%prefix% <reset><gray>You have healed yourself!" # %player% %prefix%
+feed:
+  feed_notify: "%prefix% <reset><gray>You have been fed by %executor%!" # %player% %prefix% %executor%
+  feed_others: "%prefix% <reset><gray>You have fed %target%!" # %player% %prefix% %target%
+  feed_self: "%prefix% <reset><gray>You have fed yourself!" # %player% %prefix%
+fly:
+  fly_disabled: "%prefix% <reset><gray>You have disabled flight!" # %player% %prefix%
+  fly_enabled: "%prefix% <reset><gray>You have enabled flight!" # %player% %prefix%
+  fly_disabled_others: "%prefix% <reset><gray>You have disabled %target%'s flight!" # %player% %prefix% %target%
+  fly_enabled_others: "%prefix% <reset><gray>You have enabled %target%'s flight!" # %player% %prefix% %target%
+
+commands:
+  seeechest: "%prefix% <reset><gray>You have opened %target%'s Enderchest!" # %prefix% %player% %target%
+  seeinv: "%prefix% <reset><gray>You have opened %target%'s inventory!" # %prefix% %player% %target%
+togglechat:
+  off: "%prefix% <reset><gray>%player% Has just disabled chat!" # %prefix% %player%
+  on: "%prefix% <reset><gray>%player% Has just enabled chat!" # %prefix% %player%
+notify:
+  kick: "%prefix% <reset><gray>%player% was kicked from the server by %operator% because of %reason%" # %prefix% %player% %operator% %reason%
+  ban: "%prefix% <reset><gray>%player% was banned from the server by %operator% because of %reason%" # %prefix% %player% %operator% %reason% %duration%
+  tempban: "%prefix% <reset><gray>%player% was banned from the server by %operator% because of %reason% for %duration%" # %prefix% %player% %operator% %reason% %duration%
+  ipban: "%prefix% <reset><gray>%player% was IP-banned from the server by %operator% because of %reason%" # %prefix% %player% %operator% %reason% %duration%
+  tempipban: "%prefix% <reset><gray>%player% was IP-banned from the server by %operator% because of %reason% for %duration%" # %prefix% %player% %operator% %reason% %duration%
+  unban: "%prefix% <reset><gray>%player% was unbanned from the server by %operator% because of %reason%" # %prefix% %player% %operator% %reason%

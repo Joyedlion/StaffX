@@ -1,0 +1,40 @@
+name: StaffX
+description: $description
+version: '${version}'
+
+main: xyz.joyedsecret.staffX.StaffX
+api-version: '26.3'
+load: STARTUP
+
+authors: [ Joyedlion ]
+website: joyedsecret.xyz
+
+commands:
+  vanish:
+    permission: staffx.commands.vanish
+    aliases: [v]
+  staffchat:
+    permission: staffx.commands.staffchat
+    aliases: [sc]
+  staffx:
+    permission: staffx.commands.staffx
+  heal:
+    permission: staffx.commands.heal
+  feed:
+    permission: staffx.commands.feed
+  fly:
+    permission: staffx.commands.fly
+  seeechest:
+    permission: staffx.commands.seeechest
+  seeinv:
+    permission: staffx.commands.seeinv
+  chattoggle:
+    permission: staffx.commands.chattoggle
+  ban:
+    permission: staffx.commands.ban
+  kick:
+    permission: staffx.commands.kick
+  ipban:
+    permission: staffx.commands.ipban
+  unban:
+    permission: staffx.commands.unban
